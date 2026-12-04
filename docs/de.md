@@ -1,21 +1,23 @@
 # smart #1 / #3
 
-smart #1 / #3-Integration für Gladys Assistant.
+Überwachen Sie Ihren elektrischen smart #1 / #3 in Gladys: Akku, Reichweite, Laden, Türen, Schloss und Kilometerstand.
 
 ## Installation
 
-1. Öffnen Sie in Gladys **Integrationen** und dann den Store für externe Integrationen.
-2. Suchen Sie **smart #1 / #3** und klicken Sie auf **Installieren**.
-3. Warten Sie, bis der Container gestartet ist: Die Integration erscheint in der Liste.
+Öffnen Sie in Gladys **Integrationen** und den Store für externe Integrationen. Suchen Sie **smart #1 / #3** und klicken Sie auf **Installieren**. Warten Sie, bis der Container gestartet ist.
 
 ## Konfiguration
 
-Öffnen Sie den Reiter **Konfiguration** der Integration und füllen Sie die angeforderten Felder aus. Jedes Feld wird direkt auf dem Bildschirm erklärt. Speichern Sie: Die Integration verbindet sich und zeigt ihren Status an.
+Öffnen Sie den Tab **Konfiguration** und geben Sie E-Mail und Passwort Ihres smart-Kontos ein (das der smart-App). Wählen Sie ein Aktualisierungsintervall (standardmäßig 5 Minuten; kürzere Intervalle können das Auto wach halten und die 12-V-Batterie entladen). Speichern Sie und klicken Sie auf **Verbindung testen**. Die Integration nutzt nur die smart-Cloud, eine lokale Verbindung gibt es nicht.
 
-## Verwendung
+## Nutzung
 
-Die von der Integration gefundenen Geräte erscheinen in Gladys. Sie können sie zu Ihren Dashboards hinzufügen und in Ihren Szenen verwenden.
+Öffnen Sie den Tab **Entdeckung**: Jedes Fahrzeug des Kontos wird als Gerät angeboten, mit Akkustand, Reichweite, Laden, Angesteckt, Schloss, Türen, Kilometerstand und Innentemperatur. Die Werte sind nur lesbar.
+
+## Szenen und Dashboards
+
+**Auslöser**: _Laden gestartet_, _Laden beendet_, _Akku niedrig (unter 20 %)_, mit Fahrzeugfilter und den Variablen `battery_level` und `range_km`. **Aktion**: _Fahrzeug aktualisieren_ liest das Auto sofort und liefert Akkustand, Reichweite und Ladestatus. **Widget**: _Fahrzeuge_ zeigt Akku und Reichweite live, Laden, Angesteckt und Schloss, mit einer Aktualisieren-Taste.
 
 ## Hilfe
 
-Eine Frage oder ein Problem? Fragen Sie im [Forum der Gladys-Community](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-smart-1-3/issues).
+Fragen oder Probleme? Fragen Sie im [Gladys-Community-Forum](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-smart-1-3/issues). Diese Integration steht in keiner Verbindung zu smart Automobile.
